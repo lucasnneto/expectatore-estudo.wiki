@@ -59,5 +59,18 @@ O Fluxo de login se da em 3 partes
 2. Realizar login no sistema criado
    > Realizar login no sistema interno enviando o userId e o token (bAuth) para realizar login
 
+## Obtenção de dados de usuário
+   > Para obter dados de usuário é necessário ter um token (bAuth) válido
 
-
+   ```
+      GET /auth/login
+      Ex. body:
+          {
+             _id: '123456',
+             nome: 'Teste',
+             email: 'teste@teste.com',
+             imagemUrl: teste.com/img,
+             tema:'dark',
+             idioma:'pt'
+          } 
+  ```
