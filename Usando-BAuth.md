@@ -45,6 +45,7 @@ O Fluxo de login se da em 3 partes
 ## Pós Login
 1. Redirecionamento para site criado
    > Após login no bAuth ele retorna para url enviado informações de token e idUser no params da URL (criptografado)
+
    > Obs.🔴: o bAuth sempre faz redirect para a url com final  "/pos-login".
 
     ```
